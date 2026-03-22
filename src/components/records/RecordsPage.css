@@ -1,0 +1,35 @@
+.records-page {
+  padding: 0;
+}
+
+.search-bar {
+  margin-bottom: 16px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .search-bar {
+    justify-content: center;
+  }
+
+  .search-bar input {
+    width: 100% !important;
+  }
+
+  .ant-card {
+    margin-bottom: 16px;
+  }
+}
+
+@media (min-width: 769px) {
+  .search-bar {
+    justify-content: flex-start;
+  }
+
+  .ant-card {
+    margin-bottom: 24px;
+  }
+}
