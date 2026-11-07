@@ -1,24 +1,40 @@
-# Logs
-logs
+.gradle/
+.kotlin/
+**/build/
+local.properties
+.upstream-review/
+.tools/
+.idea/
+*.iml
+*.jks
+*.keystore
+artifacts/
+
+# Image service job records may contain temporary result URLs.
+output/branding/*.job.json
+
+# Local evidence, caches, private data and signing material.
+output/
+node_modules/
+**/node_modules/
+__pycache__/
+*.pyc
 *.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
-
-node_modules
-dist
-dist-ssr
-*.local
-
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
+*.hprof
+*.apk
+*.aab
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+!.env.example
+.impeccable/
+.taste-skill/
+.vscode/
 .DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+Thumbs.db
+ci-artifacts/
+
+# JVM crash dumps are disposable local diagnostics.
+hs_err_pid*.log
